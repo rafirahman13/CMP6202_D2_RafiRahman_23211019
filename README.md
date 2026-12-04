@@ -12,10 +12,10 @@ lender's credit-risk team. The report is submitted separately on Moodle; everyth
 # on Python 3.11 or older the install fails at the resolver, not at run time.
 python -m venv .venv
 # Windows:  .venv\Scripts\activate        Linux/macOS:  source .venv/bin/activate
+python run_all.py             # full run, writes t
 python -m pip install -r requirements-dev.txt
 
-python run_all.py --fast      # smoke run, about 33 minutes, writes to outputs_fast/
-python run_all.py             # full run, writes to outputs/ (cached; resumes if interrupted)
+python run_all.py --fast      # smoke run, about 33 minutes, writes to outputs_fast/o outputs/ (cached; resumes if interrupted)
 python -m pytest -q           # unit tests (leakage, metrics, transformers, reproducibility)
 ```
 
@@ -28,7 +28,49 @@ The notebooks in `notebooks/` are thin, annotated walkthroughs that import the s
 files are their Jupytext sources. To re-execute: `jupyter nbconvert --to notebook --execute notebooks/02_eda.ipynb`.
 Notebooks 01–06 follow the analysis in order.
 
-## 2. Repository layout
+## 2. Repository Structure
+
+```text
+CMP6202_D2/
+├── README.md
+├── run_all.py                  # pipeline entry point
+├── config.py                   # frozen settings (seed 42, 70/30 split, CV, cost ratios)
+├── pyproject.toml
+├── requirements.txt            # pinned runtime libraries
+├── requirements-dev.txt        # development and test dependencies
+├── data/
+│   ├── raw/
+│   │   └── data.csv            # original UCI Taiwanese Bankruptcy dataset (read-only)
+│   └── processed/
+│       ├── 01_clean_column_names.csv
+│       ├── 02_train.csv        # 70% training set
+│       └── 02_test.csv         # 30% test set (guarded by the frozen-config check)
+├── src/
+│   ├── data_io.py              # loading and integrity audit
+│   ├── split.py                # stratified split and test-set lock
+│   ├── transformers.py         # in-fold transformations
+│   ├── pipelines.py            # pipeline factory (SMOTE inside training folds)
+│   ├── models.py               # nine model families plus a no-skill baseline
+│   ├── features.py             # feature selection, stability and ablation
+│   ├── tuning.py               # repeated CV, randomised search and nested CV
+│   ├── evaluation.py           # PR-AUC, thresholds, expected cost and bootstrap
+│   ├── stats_tests.py          # corrected t-test, Wilcoxon and Cliff’s delta
+│   ├── explain.py              # SHAP, permutation importance and error profiles
+│   ├── plots.py, plots_extra.py, plots_story.py  # figures, tables and diagrams
+│   ├── stages_*.py             # pipeline stages called by run_all.py
+│   ├── report_numbers.py       # source for reported numbers
+│   └── utils.py, context.py    # shared helpers
+├── notebooks/                  # 01_data_audit through 06_explainability_errors
+├── tests/                      # pytest suite
+├── scripts/
+│   └── check_reproducibility.py
+├── docs/                       # data dictionary, methods, model card and certificates
+├── evidence/                   # earlier run logs, configs and fast-recovery evidence
+├── outputs/                    # final results: figures, tables, models and logs
+└── outputs_fast/               # separate smoke-run outputs
+```
+
+### File purposes
 
 | Path | Purpose |
 |---|---|
