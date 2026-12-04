@@ -1,0 +1,6 @@
+Aspect,Specification
+Intended users,Credit-risk analysts and portfolio managers screening listed corporate borrowers
+Intended use,Early-warning ranking that prioritises firms for human financial review
+Decision supported,Which firms to examine first; the alert line follows the lender's cost ratio
+Out of scope,"Automatic refusal, pricing or termination; unlisted SMEs; other countries or periods; individuals"
+Population,"Listed Taiwanese firms, 1999–2009 (6,819 records)"

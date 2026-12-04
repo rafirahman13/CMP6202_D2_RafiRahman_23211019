@@ -1,0 +1,9 @@
+Metric,Test result,Reference
+PR-AUC,"0.504 [0.397, 0.628]",No skill 0.032
+ROC-AUC,"0.945 [0.922, 0.965]",–
+Brier score,"0.0218 [0.0190, 0.0246]",–
+Calibration slope,"1.13 [0.98, 1.27]",Ideal 1
+Recall at 10:1,"71% [59%, 82%]",–
+Precision at 10:1,29%,Base rate 3.2%
+Cost saving at 10:1,54%,Against flagging nobody
+Failures in the riskiest 10%,76%,Gains chart

@@ -1,0 +1,5 @@
+Model,CV PR-AUC,Test PR-AUC
+Extra trees,0.425,0.466
+Logistic regression,0.386,0.419
+Soft-voting ensemble,0.448,0.504
+XGBoost,0.445,0.531

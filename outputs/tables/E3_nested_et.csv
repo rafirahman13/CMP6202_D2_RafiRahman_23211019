@@ -1,0 +1,6 @@
+outer_fold,inner_best,pr_auc,roc_auc,brier,best_params
+0,0.36408518335290996,0.6118747521789973,0.964372992598799,0.02081122053461028,"{'model__min_samples_leaf': 2, 'model__max_features': 'sqrt', 'model__max_depth': None, 'model__class_weight': None}"
+1,0.4360865807079479,0.3268057614073146,0.9473886328725039,0.02534563803914039,"{'model__min_samples_leaf': 2, 'model__max_features': 'sqrt', 'model__max_depth': None, 'model__class_weight': None}"
+2,0.4184127534036932,0.4541527980761691,0.95365521575199,0.02365208359149101,"{'model__min_samples_leaf': 2, 'model__max_features': 'sqrt', 'model__max_depth': None, 'model__class_weight': None}"
+3,0.40629866090921785,0.3989187566974598,0.9420892601265158,0.04332924712718328,"{'model__min_samples_leaf': 5, 'model__max_features': 0.4, 'model__max_depth': 10, 'model__class_weight': 'balanced'}"
+4,0.4489789094573942,0.2911531038218498,0.8791847041847042,0.04513692549493594,"{'model__min_samples_leaf': 5, 'model__max_features': 0.4, 'model__max_depth': 10, 'model__class_weight': 'balanced'}"

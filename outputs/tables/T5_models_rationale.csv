@@ -1,0 +1,11 @@
+Model family,Why included (link to EDA),Imbalance handling (default)
+Dummy (prior),No-skill reference (EDA a),—
+Logistic regression,"Interpretable baseline; needs clipping/pruning (EDA b, c)",class weights
+k-nearest neighbours,Similar firms → similar fate?; distance-sensitive,SMOTE
+SVM (RBF),Non-linear margin; ranking only (no probabilities),class weights
+Random forest,Scale-invariant; robust to mixed scales (EDA c),class weights
+Extra trees,Extra randomness lowers variance on collinear data (EDA b),class weights
+Hist. gradient boosting,Threshold effects and interactions in ratios,class weights
+XGBoost,Regularised boosting; strong in bankruptcy literature,scale_pos_weight
+LightGBM,Second boosting library (robustness of conclusion),class weights
+Neural network (MLP),Flexible model; tests over-fitting risk with 154 positives,SMOTE

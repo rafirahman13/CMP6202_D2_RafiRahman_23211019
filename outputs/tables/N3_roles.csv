@@ -1,0 +1,5 @@
+Role,Screens,May,May not
+Credit analyst,Review queue; firm detail,Review alerts; record a decision,Change thresholds or the model
+Team leader,Overview; scenarios; capacity; risk bands,Choose the cost ratio and capacity,Edit logged decisions
+Data owner,Upload; data checks; feature explorer,Upload ratios; confirm definitions,Edit scores
+Model-risk reviewer,Model health; governance; missed failures; settings,Approve triggers; read the audit log,Alter the frozen model

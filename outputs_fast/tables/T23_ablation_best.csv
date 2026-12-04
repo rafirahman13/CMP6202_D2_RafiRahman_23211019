@@ -1,0 +1,4 @@
+Factor,Boosting (HGB),Logistic regression,Random forest
+Imbalance handling,class weight (0.392),class weight (0.365),class weight (0.389)
+Outlier handling,none (0.392),none (0.372),none (0.375)
+Feature selection,all features (0.411),ANOVA (0.384),mutual info (0.395)

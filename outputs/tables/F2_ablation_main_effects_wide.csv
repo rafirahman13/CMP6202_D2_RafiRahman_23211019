@@ -1,0 +1,10 @@
+Factor,Level,HGB,LR,RF
+imbalance,class_weight,0.405,0.379,0.391
+imbalance,smote,0.377,0.375,0.355
+outlier,none,0.397,0.381,0.373
+outlier,winsorise,0.385,0.373,0.372
+selection,all,0.424,0.361,0.38
+selection,anova,0.359,0.396,0.353
+selection,corr_pruned,0.415,0.363,0.389
+selection,l1,0.361,0.38,0.355
+selection,mi,0.397,0.386,0.388

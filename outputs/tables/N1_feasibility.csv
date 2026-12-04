@@ -1,0 +1,8 @@
+Dimension,Evidence from this study,Assessment
+Data,"95 annual financial ratios per firm; no identifiers, dates or text",Feasible if the lender can produce the same ratios; definitions must be confirmed
+Scoring speed,"0.40 s for 1,000 firms on a 2-core cloud machine; model file 6.0 MB",Feasible for quarterly batches or on-demand checks without special hardware
+Retraining effort,"Full pipeline about 55 minutes on 2 cores, resumable by stage (README)",Feasible quarterly or when monitoring triggers; threshold changes need no retraining
+Analyst workload,"80 alerts per 1,000 firms at 10:1; 29% of alerts are failures",Feasible if the team can review about 7% of the portfolio; capacity planner shows the trade-off
+Economic value,"Expected cost 149.6 against 322.6 per 1,000 if nobody is flagged (54% lower)",Saving grows with the cost ratio (17% at 1:1); the lender must agree the ratio
+Explainability and governance,"SHAP and permutation importance, model card, frozen configuration hash, decision log",Supports human review; fairness cannot be measured without protected attributes
+Main risks,Random (not out-of-time) split; 66 test failures; Taiwanese firms 1999–2009,A pilot with out-of-time validation is required before reliance

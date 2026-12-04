@@ -1,0 +1,4 @@
+outer_fold,inner_best,pr_auc,roc_auc,brier,best_params
+0,0.37683736216473296,0.4586965945817398,0.9547158494526915,0.0236242397991199,"{'model__min_samples_leaf': 2, 'model__max_features': 0.4, 'model__max_depth': 6, 'model__class_weight': None}"
+1,0.4070199650274094,0.38802914694214463,0.9494397759103641,0.024040818184538928,"{'model__min_samples_leaf': 2, 'model__max_features': 0.4, 'model__max_depth': 6, 'model__class_weight': None}"
+2,0.420215469567117,0.3748161262902513,0.8942959001782531,0.02433423699694541,"{'model__min_samples_leaf': 2, 'model__max_features': 0.4, 'model__max_depth': 6, 'model__class_weight': None}"

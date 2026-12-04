@@ -1,0 +1,36 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-9.1.1, pluggy-1.7.0 -- C:\CMP6202_Rerun\CMP6202_D2_RafiRahman_23211019\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\CMP6202_Rerun\CMP6202_D2_RafiRahman_23211019
+configfile: pyproject.toml
+testpaths: tests
+plugins: platformdirs-4.14.9
+collecting ... collected 25 items
+
+tests/test_metrics.py::test_expected_cost_hand_example PASSED            [  4%]
+tests/test_metrics.py::test_cost_curve_matches_bruteforce PASSED         [  8%]
+tests/test_metrics.py::test_optimal_threshold_minimises_cost PASSED      [ 12%]
+tests/test_metrics.py::test_threshold_metrics_counts PASSED              [ 16%]
+tests/test_metrics.py::test_stratified_bootstrap_keeps_class_counts PASSED [ 20%]
+tests/test_metrics.py::test_corrected_ttest_larger_p_than_naive PASSED   [ 24%]
+tests/test_metrics.py::test_cliffs_delta_extremes PASSED                 [ 28%]
+tests/test_metrics.py::test_holm_and_jaccard PASSED                      [ 32%]
+tests/test_no_leakage.py::test_test_set_locked_before_freeze PASSED      [ 36%]
+tests/test_no_leakage.py::test_test_set_unlocks_after_freeze_and_logs PASSED [ 40%]
+tests/test_no_leakage.py::test_tampered_config_relocks_test_set PASSED   [ 44%]
+tests/test_no_leakage.py::test_fitted_pipeline_unchanged_by_prediction_data PASSED [ 48%]
+tests/test_no_leakage.py::test_smote_only_resamples_training_fold PASSED [ 52%]
+tests/test_reproducibility.py::test_repeated_cv_is_deterministic PASSED  [ 56%]
+tests/test_reproducibility.py::test_tree_family_deterministic PASSED     [ 60%]
+tests/test_reproducibility.py::test_config_is_frozen PASSED              [ 64%]
+tests/test_split.py::test_split_sizes_and_stratification PASSED          [ 68%]
+tests/test_split.py::test_split_is_disjoint_and_deterministic PASSED     [ 72%]
+tests/test_split.py::test_real_split_matches_specification PASSED        [ 76%]
+tests/test_transformers.py::test_drop_constant PASSED                    [ 80%]
+tests/test_transformers.py::test_clip_uses_fit_quantiles_only PASSED     [ 84%]
+tests/test_transformers.py::test_correlation_pruner_drops_duplicate PASSED [ 88%]
+tests/test_transformers.py::test_selectk_finds_signal_and_is_deterministic PASSED [ 92%]
+tests/test_transformers.py::test_selectk_large_k_keeps_all PASSED        [ 96%]
+tests/test_transformers.py::test_anomaly_count PASSED                    [100%]
+
+============================= 25 passed in 6.15s ==============================

@@ -1,0 +1,11 @@
+Feature,Cliff's δ,Median (bankrupt),Median (healthy),p (Holm)
+Persistent EPS in the Last Four Seasons,-0.774,0.196,0.225,2.9e-58
+Net Income to Total Assets,-0.755,0.766,0.811,2.2e-55
+Net profit before tax/Paid-in capital,-0.751,0.154,0.179,9.2e-55
+Per Share Net profit before tax (Yuan ¥),-0.749,0.155,0.180,1.7e-54
+Continuous interest rate (after tax),-0.747,0.781,0.782,2.7e-54
+Retained Earnings to Total Assets,-0.743,0.913,0.938,1.3e-53
+Net Income to Stockholder's Equity,-0.731,0.836,0.841,5.4e-52
+Total debt/Total net worth,0.730,0.016,0.005,7.7e-52
+ROA(B) before interest and depreciation after tax,-0.726,0.487,0.553,3.0e-51
+ROA(C) before interest and depreciation before interest,-0.725,0.441,0.504,4.1e-51

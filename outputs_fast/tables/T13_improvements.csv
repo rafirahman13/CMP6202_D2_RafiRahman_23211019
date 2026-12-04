@@ -1,0 +1,4 @@
+Option (train CV only),Compared with,CV PR-AUC,Δ PR-AUC,p (corrected),Status
+Stacking (LR meta-learner),Soft-voting ensemble,0.422 ± 0.056,-0.014,0.572,Not adopted; test set not used
+Seed-averaged LightGBM (5 seeds),LightGBM,0.428 ± 0.106,+0.003,0.911,Not adopted; test set not used
+LightGBM + engineered anomaly count,LightGBM,0.413 ± 0.109,-0.012,0.606,Not adopted; test set not used

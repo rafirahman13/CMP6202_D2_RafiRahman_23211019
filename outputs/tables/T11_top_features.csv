@@ -1,0 +1,11 @@
+Feature,Permutation ΔPR-AUC,SD,SHAP rank
+Borrowing dependency,0.070,0.017,2
+Interest-bearing debt interest rate,0.054,0.011,6
+Debt ratio %,0.050,0.014,18
+Persistent EPS in the Last Four Seasons,0.046,0.025,4
+ROA(C) before interest and depreciation before interest,0.031,0.019,5
+Quick Ratio,0.029,0.011,1
+Research and development expense rate,0.024,0.011,16
+Revenue per person,0.019,0.006,42
+Allocation rate per person,0.016,0.006,7
+Cash/Total Assets,0.012,0.004,38

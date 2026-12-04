@@ -1,0 +1,70 @@
+2026-12-04 02:28:40,159 | INFO    | cmp6202 | run_all start (fast=False, recompute=False, up to 'card')
+2026-12-04 02:28:41,523 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 02:28:41,953 | INFO    | cmp6202 | stage 'audit' finished in 1.8 s
+2026-12-04 02:28:43,623 | INFO    | cmp6202 | stage 'split' finished in 1.7 s
+2026-12-04 02:28:49,741 | INFO    | cmp6202 | stage 'eda' finished in 6.1 s
+2026-12-04 02:28:57,209 | INFO    | cmp6202 | baseline dummy finished in 7.5 s
+2026-12-04 02:29:01,068 | INFO    | cmp6202 | baseline lr finished in 3.9 s
+2026-12-04 02:29:51,195 | INFO    | cmp6202 | run_all start (fast=False, recompute=False, up to 'card')
+2026-12-04 02:29:52,603 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 02:29:53,014 | INFO    | cmp6202 | stage 'audit' finished in 1.8 s
+2026-12-04 02:29:54,478 | INFO    | cmp6202 | stage 'split' finished in 1.5 s
+2026-12-04 02:30:00,148 | INFO    | cmp6202 | stage 'eda' finished in 5.7 s
+2026-12-04 02:30:04,492 | INFO    | cmp6202 | baseline dummy finished in 4.3 s
+2026-12-04 02:30:06,540 | INFO    | cmp6202 | baseline lr finished in 2.0 s
+2026-12-04 02:30:08,812 | INFO    | cmp6202 | baseline knn finished in 2.3 s
+2026-12-04 02:30:13,187 | INFO    | cmp6202 | baseline svm finished in 4.4 s
+2026-12-04 02:30:57,020 | INFO    | cmp6202 | baseline rf finished in 43.8 s
+2026-12-04 02:31:11,300 | INFO    | cmp6202 | baseline et finished in 14.3 s
+2026-12-04 02:32:33,078 | INFO    | cmp6202 | baseline hgb finished in 81.8 s
+2026-12-04 02:32:55,262 | INFO    | cmp6202 | baseline xgb finished in 22.2 s
+2026-12-04 02:33:11,960 | INFO    | cmp6202 | baseline lgbm finished in 16.7 s
+2026-12-04 02:33:38,821 | INFO    | cmp6202 | baseline mlp finished in 26.9 s
+2026-12-04 02:33:39,283 | INFO    | cmp6202 | stage 'baselines' finished in 219.1 s
+2026-12-04 02:37:46,286 | INFO    | cmp6202 | selection study done for lr
+2026-12-04 02:45:47,176 | INFO    | cmp6202 | selection study done for et
+2026-12-04 02:48:11,590 | INFO    | cmp6202 | run_all start (fast=False, recompute=False, up to 'card')
+2026-12-04 02:48:12,924 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 02:48:13,348 | INFO    | cmp6202 | stage 'audit' finished in 1.8 s
+2026-12-04 02:48:14,670 | INFO    | cmp6202 | stage 'split' finished in 1.3 s
+2026-12-04 02:48:19,902 | INFO    | cmp6202 | stage 'eda' finished in 5.2 s
+2026-12-04 02:48:20,348 | INFO    | cmp6202 | stage 'baselines' finished in 0.4 s
+2026-12-04 02:50:23,631 | INFO    | cmp6202 | stage 'selection' finished in 123.3 s
+2026-12-04 02:50:44,976 | INFO    | cmp6202 | ablation 10/60
+2026-12-04 02:51:44,518 | INFO    | cmp6202 | ablation 20/60
+2026-12-04 02:58:22,013 | INFO    | cmp6202 | ablation 30/60
+2026-12-04 03:03:59,330 | INFO    | cmp6202 | ablation 40/60
+2026-12-04 03:09:47,495 | INFO    | cmp6202 | ablation 50/60
+2026-12-04 03:12:51,323 | INFO    | cmp6202 | ablation 60/60
+2026-12-04 03:13:01,619 | INFO    | cmp6202 | stage 'ablation' finished in 1358.0 s
+2026-12-04 03:13:59,781 | INFO    | cmp6202 | search lr finished in 58.1 s
+2026-12-04 03:14:16,089 | INFO    | cmp6202 | search knn finished in 16.3 s
+2026-12-04 03:14:51,907 | INFO    | cmp6202 | search svm finished in 35.8 s
+2026-12-04 03:23:14,116 | INFO    | cmp6202 | search rf finished in 502.2 s
+2026-12-04 03:25:08,122 | INFO    | cmp6202 | search et finished in 114.0 s
+2026-12-04 03:32:41,049 | INFO    | cmp6202 | search hgb finished in 452.9 s
+2026-12-04 03:35:11,932 | INFO    | cmp6202 | search xgb finished in 150.9 s
+2026-12-04 03:36:59,620 | INFO    | cmp6202 | search lgbm finished in 107.7 s
+2026-12-04 03:41:24,898 | INFO    | cmp6202 | search mlp finished in 265.3 s
+2026-12-04 03:46:05,324 | INFO    | cmp6202 | stage 'tuning' finished in 1983.7 s
+2026-12-04 03:53:19,344 | INFO    | cmp6202 | stage 'nested' finished in 434.0 s
+2026-12-04 03:56:30,041 | INFO    | cmp6202 | configuration frozen: c3e6b84d3663
+2026-12-04 03:56:30,047 | INFO    | cmp6202 | stage 'finalise' finished in 190.7 s
+2026-12-04 03:58:09,877 | INFO    | cmp6202 | stage 'test' finished in 99.8 s
+2026-12-04 04:02:36,021 | INFO    | cmp6202 | stage 'explain' finished in 266.1 s
+2026-12-04 04:09:36,577 | INFO    | cmp6202 | stage 'diagnostics' finished in 420.6 s
+2026-12-04 04:13:15,913 | INFO    | cmp6202 | recovery extras part 13 finished in 1.0 s
+2026-12-04 04:13:16,297 | INFO    | cmp6202 | recovery extras part 14 finished in 0.4 s
+2026-12-04 04:13:18,683 | INFO    | cmp6202 | recovery stage card finished in 0.0 s
+2026-12-04 04:16:00,807 | INFO    | cmp6202 | recovery stage extras finished in 32.8 s
+2026-12-04 04:16:00,811 | INFO    | cmp6202 | recovery stage card finished in 0.0 s
+2026-12-04 04:31:53,947 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 04:32:14,623 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 04:32:44,631 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 04:33:04,437 | INFO    | cmp6202 | configuration already frozen; not re-freezing (use --recompute to redo)
+2026-12-04 04:33:16,030 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 04:33:35,543 | INFO    | cmp6202 | configuration already frozen; not re-freezing (use --recompute to redo)
+2026-12-04 04:35:28,466 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 04:35:48,287 | INFO    | cmp6202 | configuration already frozen; not re-freezing (use --recompute to redo)
+2026-12-04 05:12:22,971 | INFO    | cmp6202 | audit: 6819 rows, 220 positives, 0 missing
+2026-12-04 05:12:41,811 | INFO    | cmp6202 | configuration already frozen; not re-freezing (use --recompute to redo)

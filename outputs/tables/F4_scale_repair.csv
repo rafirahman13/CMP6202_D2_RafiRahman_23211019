@@ -1,0 +1,5 @@
+Variant,CV PR-AUC (5×3),Δ vs reference,p (corrected)
+"Winsorise 1–99% + standardise (default, reference)",0.380 ± 0.064,reference,—
+"No winsorising, standardise only",0.377 ± 0.050,-0.003,0.904
+Scale split (flag + in-scale fill) + winsorise,0.380 ± 0.070,-0.001,0.941
+Quantile (rank-to-normal) transform,0.399 ± 0.061,+0.018,0.557

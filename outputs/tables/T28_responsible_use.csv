@@ -1,0 +1,5 @@
+Risk,Control,Where
+A false alarm harms a healthy firm,Analyst review of every alert; a route to supply new accounts,Appendix L
+A missed failure looks solvent,Treat scores near the line as a review band; add market data,Appendix I
+Group fairness cannot be measured,"Stated as a limitation, not as evidence of fairness",Appendix L
+The population drifts,Re-validate out-of-time; monitor alert rate and calibration,Appendix L

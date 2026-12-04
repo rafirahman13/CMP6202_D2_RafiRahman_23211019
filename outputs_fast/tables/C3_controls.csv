@@ -1,0 +1,7 @@
+Control,Code,Verified by
+Test file locked until the freeze,split.load_test,test_test_set_locked_before_freeze
+Editing the frozen file re-locks it,split.freeze_hash_path,test_tampered_config_relocks_test_set
+Every access is logged,split.load_test,test_test_set_unlocks_after_freeze_and_logs
+Fitted steps never learn from prediction data,pipelines.build_pipeline,test_fitted_pipeline_unchanged_by_prediction_data
+SMOTE adds no rows at prediction time,pipelines.build_pipeline,test_smote_only_resamples_training_fold
+"Split is stratified, disjoint and deterministic",split.make_split,test_split_sizes_and_stratification; test_split_is_disjoint_and_deterministic

@@ -1,0 +1,94 @@
+{
+  "finalists": {
+    "et": {
+      "best_params": {
+        "model__class_weight": null,
+        "model__max_depth": null,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 2
+      },
+      "calibration": "none",
+      "cv_pr_auc": 0.4254235541638159,
+      "f2_threshold": 0.1262403151331955,
+      "file": "et.joblib",
+      "label": "Extra trees",
+      "pipeline": "ExtraTreesClassifier",
+      "sha256": "7f3ee12742307ae1ba70e14bffb663b2842874fb06b31cb1a33f05d2e16b0155",
+      "thresholds_by_cost_ratio": {
+        "1": 0.4435493827160493,
+        "10": 0.09666861598440545,
+        "20": 0.06077972709551657,
+        "5": 0.18437037037037038
+      }
+    },
+    "lr": {
+      "best_params": {
+        "model__C": 0.09022004468565618,
+        "model__l1_ratio": 1.0,
+        "prune__threshold": 0.95,
+        "select__k": 20,
+        "select__method": "tree"
+      },
+      "calibration": "none",
+      "cv_pr_auc": 0.38583364003517945,
+      "f2_threshold": 0.7344746705950772,
+      "file": "lr.joblib",
+      "label": "Logistic regression",
+      "pipeline": "clip -> prune -> select[tree,k=20] -> scale -> LogisticRegression",
+      "sha256": "973c3b56a604ac15c4a86f9f0c6e51e30de680a42fd1afee918828411cbd1d27",
+      "thresholds_by_cost_ratio": {
+        "1": 0.9935449719915096,
+        "10": 0.6294557917127329,
+        "20": 0.5850829408021151,
+        "5": 0.8128511054381042
+      }
+    },
+    "vote": {
+      "calibration": "sigmoid",
+      "cv_pr_auc": 0.4483341906761596,
+      "f2_threshold": 0.06910993879559849,
+      "file": "vote.joblib",
+      "label": "Soft-voting ensemble",
+      "pipeline": "CalibratedClassifierCV",
+      "sha256": "414d65e73836f446a16bc316b6f57ac1868f57b2a88d9dd640d84337b8443ce0",
+      "thresholds_by_cost_ratio": {
+        "1": 0.5829267363365802,
+        "10": 0.07007641236637542,
+        "20": 0.03465786055995141,
+        "5": 0.15570703848816103
+      }
+    },
+    "xgb": {
+      "best_params": {
+        "model__colsample_bytree": 0.4,
+        "model__learning_rate": 0.025644046794293652,
+        "model__max_depth": 6,
+        "model__min_child_weight": 3,
+        "model__n_estimators": 200,
+        "model__reg_lambda": 0.31519872951938893,
+        "model__scale_pos_weight": 1,
+        "model__subsample": 1.0
+      },
+      "calibration": "none",
+      "cv_pr_auc": 0.44467399767311905,
+      "f2_threshold": 0.0515228029322066,
+      "file": "xgb.joblib",
+      "label": "XGBoost",
+      "pipeline": "XGBClassifier",
+      "sha256": "5497b25bdeae74d816c036e2a6a542ea6f683252ec9cf6d3017e582bb9533e3a",
+      "thresholds_by_cost_ratio": {
+        "1": 0.5489414234956106,
+        "10": 0.054830936094125114,
+        "20": 0.05285575737555822,
+        "5": 0.0593084916472435
+      }
+    }
+  },
+  "frozen_utc": "2026-12-04T03:56:29+00:00",
+  "primary_cost_ratio": 10,
+  "primary_model": "vote",
+  "raw_data_sha256": "67bf2e7c75490f7ad3f76bbce57d49cdc25967cdab607527b94f944863fa14d8",
+  "seed": 42,
+  "selection_rule": "highest mean repeated 5x3 CV PR-AUC among finalists",
+  "train_sha256": "43f521b28083675b62ae0aba58e3050eeea16cca73df1c7abc2d4445810a9626"
+}

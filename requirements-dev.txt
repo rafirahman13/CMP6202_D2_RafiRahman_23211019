@@ -1,0 +1,5 @@
+# Development and quality tools (tests, linting, formatting).
+-r requirements.txt
+pytest==9.1.1
+ruff==0.17.6
+black==26.10.1

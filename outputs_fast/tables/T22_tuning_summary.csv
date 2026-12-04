@@ -1,0 +1,10 @@
+Family,Default CV,Tuned CV,Gain,Nested CV
+Logistic regression,0.369,0.381,+0.011,0.377
+k-nearest neighbours,0.241,0.330,+0.089,–
+SVM (RBF),0.243,0.365,+0.122,–
+Random forest,0.404,0.412,+0.008,–
+Extra trees,0.417,0.424,+0.007,0.407
+Hist. gradient boosting,0.400,0.415,+0.015,–
+XGBoost,0.387,0.414,+0.026,–
+LightGBM,0.420,0.425,+0.006,0.398
+Neural network (MLP),0.290,0.316,+0.026,–

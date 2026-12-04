@@ -1,0 +1,6 @@
+Step,Action,Proposed pass condition
+Agree,Fix the cost ratio r and the 95 ratio definitions,Sign-off by the credit committee
+Shadow,Score one quarter of the portfolio without acting,Alert rate within two points of expected
+Compare,"Out-of-time recall, precision and calibration",Inside the test intervals of Section 4
+Go live,Review every alert and log each decision,A recorded human decision per alert
+Monitor,"Track alert rate, calibration slope and PR-AUC; recalibrate when a trigger fires",No trigger breached (Appendix L)

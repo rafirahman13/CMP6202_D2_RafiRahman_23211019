@@ -1,0 +1,11 @@
+Feature,Permutation ΔPR-AUC,SD,SHAP rank
+Interest-bearing debt interest rate,0.046,0.010,7
+Borrowing dependency,0.045,0.017,1
+Quick Ratio,0.025,0.020,2
+Degree of Financial Leverage (DFL),0.021,0.003,23
+Debt ratio %,0.020,0.016,11
+Persistent EPS in the Last Four Seasons,0.014,0.026,3
+Liability to Equity,0.012,0.005,16
+Net worth/Assets,0.012,0.007,27
+Revenue per person,0.011,0.010,33
+Continuous interest rate (after tax),0.010,0.014,12

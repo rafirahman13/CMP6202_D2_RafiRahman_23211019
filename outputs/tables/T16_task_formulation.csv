@@ -1,0 +1,8 @@
+Element,Specification,Reason
+Target,"Bankrupt? (1 = failed, 0 = healthy)",Binary label observed in the file
+Learning type,Supervised binary classification,Labels exist; the outcome is categorical
+Inputs,95 financial ratios per firm,Numeric; no missing values (Appendix A)
+Output,Probability of failure for each firm,Needed for ranking and cost-based thresholds
+Decision rule,Alert if probability >= 1/(1+r),r = cost of a miss relative to a false alarm
+Primary metric,"PR-AUC, then expected cost per 1,000 firms",Informative at a 3.2% base rate
+Rejected framings,Regression; clustering,Target is not continuous; labels would be wasted

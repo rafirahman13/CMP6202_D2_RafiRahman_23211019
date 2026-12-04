@@ -1,0 +1,10 @@
+Model,Search space
+Logistic regression,"C: loguniform(0.001, 100); l1_ratio: {0.0, 1.0}; prune__threshold: {0.9, 0.95, 0.99}; select__method: {anova, mi, l1, tree}; select__k: {10, 20, 30, 45, 94}"
+k-nearest neighbours,"n_neighbors: randint(5, 80); weights: {uniform, distance}; select__k: {10, 15, 20, 30}"
+SVM (RBF),"C: loguniform(0.1, 100); gamma: loguniform(0.0001, 0.1); select__k: {15, 30, 45}"
+Random forest,"max_depth: {None, 6, 10, 16}; min_samples_leaf: {1, 2, 5, 10}; max_features: {sqrt, 0.2, 0.4}; class_weight: {balanced_subsample, balanced, None}"
+Extra trees,"max_depth: {None, 6, 10, 16}; min_samples_leaf: {1, 2, 5, 10}; max_features: {sqrt, 0.2, 0.4}; class_weight: {balanced_subsample, balanced, None}"
+Hist. gradient boosting,"learning_rate: loguniform(0.02, 0.2); max_iter: {150, 300, 500}; max_leaf_nodes: {7, 15, 31}; min_samples_leaf: {10, 20, 40}; l2_regularization: loguniform(0.001, 10); class_weight: {balanced, None}"
+XGBoost,"n_estimators: {200, 400, 700}; learning_rate: loguniform(0.01, 0.2); max_depth: {2, 3, 4, 6}; subsample: {0.6, 0.8, 1.0}; colsample_bytree: {0.4, 0.6, 0.8, 1.0}; min_child_weight: {1, 3, 5}; scale_pos_weight: {1, 5, 15, 30}; reg_lambda: loguniform(0.1, 10)"
+LightGBM,"n_estimators: {200, 400, 700}; learning_rate: loguniform(0.01, 0.2); num_leaves: {7, 15, 31}; min_child_samples: {10, 20, 40}; subsample: {0.6, 0.8, 1.0}; colsample_bytree: {0.4, 0.6, 0.8, 1.0}; reg_lambda: loguniform(0.001, 10); class_weight: {balanced, None}"
+Neural network (MLP),"hidden_layer_sizes: {(16,), (32,), (64,), (32, 16)}; alpha: loguniform(1e-05, 0.1); learning_rate_init: loguniform(0.0001, 0.01)"

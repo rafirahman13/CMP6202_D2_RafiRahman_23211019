@@ -1,0 +1,21 @@
+# Runtime dependencies (pinned for reproducibility; tested with Python 3.13.18 and 3.14.2, CPU only).
+# Requires Python >= 3.12 (numpy 2.5, scipy 1.18, xgboost 3.4 and shap 0.54 do not install on older versions).
+# Install:  python -m pip install -r requirements.txt
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+lightgbm==4.7.0
+shap==0.54.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+pillow==12.3.0
+# Notebook execution
+jupytext==1.19.7
+nbconvert==7.17.2
+nbformat==5.11.1
+ipykernel==7.4.0

@@ -1,0 +1,6 @@
+Challenge,How it was met,Remaining limit
+Accuracy looked excellent (96.8%) for a useless model,PR-AUC and cost-based thresholds,Only 66 test failures
+"22 training columns mix [0, 1] ratios with raw values",Scale-robust trees; repairs tested,Explanations need care
+"SMOTE, scaling and selection could leak",All steps in-fold; tests; shuffled labels,None found
+SHAP cannot explain a calibrated ensemble,SHAP on the boosting member; permutation importance,SHAP covers one member
+Selection gains looked larger than they were,Paired tests at a pre-set k,Gains not significant

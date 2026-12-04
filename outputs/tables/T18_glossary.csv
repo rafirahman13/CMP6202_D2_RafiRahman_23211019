@@ -1,0 +1,6 @@
+Term,Meaning for a credit manager,Used in
+PR-AUC,How well failed firms rank above healthy ones; 0.032 means no skill,"Sections 3.2, 4"
+Cost ratio r,Cost of a missed failure relative to one false alarm,Section 4
+Calibrated probability,A score of 30% means about three in ten such firms failed,Appendix J
+Recall and precision,Share of failures caught; share of alerts that are failures,Section 4
+Alert,A firm scoring above the cut-off set by r; an analyst reviews it,Section 4

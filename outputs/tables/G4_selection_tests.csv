@@ -1,0 +1,8 @@
+Variant,CV PR-AUC (5×3),Δ vs reference,p (corrected)
+"Logistic regression, all features (reference)",0.362 ± 0.055,reference,—
+"Logistic regression, ANOVA k=30",0.392 ± 0.059,+0.029,0.245
+"Logistic regression, mutual information k=30",0.400 ± 0.057,+0.037,0.225
+"Logistic regression, |r|>0.95 pruning",0.362 ± 0.064,0.000,0.977
+"Extra trees, all features (reference)",0.429 ± 0.060,reference,—
+"Extra trees, ANOVA k=30",0.403 ± 0.069,-0.026,0.300
+"Extra trees, |r|>0.95 pruning",0.432 ± 0.062,+0.003,0.874

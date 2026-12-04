@@ -1,0 +1,4 @@
+Metric,Test value,Proposed trigger,Action
+"Alert rate per 1,000 firms",88,More than two points from expected,Investigate data and population
+Calibration slope,"1.05 [0.94, 1.21]",Outside 0.8–1.2,Recalibrate
+PR-AUC,0.461,Below 0.367 (test lower bound),Revalidate or retrain

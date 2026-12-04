@@ -1,0 +1,4 @@
+Option (train CV only),Compared with,CV PR-AUC,Δ PR-AUC,p (corrected),Status
+Stacking (LR meta-learner),Soft-voting ensemble,0.439 ± 0.077,-0.010,0.543,Not adopted; test set not used
+Seed-averaged XGBoost (5 seeds),XGBoost,0.451 ± 0.100,+0.007,0.551,Not adopted; test set not used
+XGBoost + engineered anomaly count,XGBoost,0.442 ± 0.094,-0.003,0.715,Not adopted; test set not used

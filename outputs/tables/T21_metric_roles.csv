@@ -1,0 +1,6 @@
+Metric,Question answered,Role
+PR-AUC,How well are failures ranked?,Primary; model choice
+ROC-AUC,"Overall ranking, comparable across studies",Secondary
+"Brier score, slope, ECE",Are the probabilities calibrated?,"Calibration, thresholds"
+"Expected cost per 1,000",What does the lender pay at ratio r?,Operating decision (RQ3)
+"Recall, precision, F2, MCC","Who is caught, at what review load?",Operating point

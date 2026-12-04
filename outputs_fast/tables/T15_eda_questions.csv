@@ -1,0 +1,5 @@
+Question,Method,Where answered
+(a) Imbalance and metric distortion,Class counts; trivial classifiers,Sections 1.3 and 2.3; Appendix B
+(b) Separating and collinear features,Cliff's δ with Holm-adjusted tests; clustered |r|,Section 2.3; Appendix B
+(c) Heavy tails and outlier handling,Skewness before and after winsorising; scale audit,Section 2.3; Appendices A and F
+(d) Leakage and redundant columns,Integrity audit; separation and |r| checks,Section 2.3; Appendices A and C

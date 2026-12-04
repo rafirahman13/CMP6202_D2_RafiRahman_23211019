@@ -1,0 +1,10 @@
+Model,"Best parameters (randomised search, 5-fold, PR-AUC)"
+Logistic regression,C=0.07459; l1_ratio=0; prune__threshold=0.99; select__k=30; select__method=tree
+k-nearest neighbours,n_neighbors=76; weights=uniform; select__k=10
+SVM (RBF),C=0.2938; gamma=0.0001494; select__k=15
+Random forest,min_samples_leaf=2; max_features=sqrt; max_depth=None; class_weight=None
+Extra trees,min_samples_leaf=2; max_features=sqrt; max_depth=None; class_weight=None
+Hist. gradient boosting,class_weight=None; l2_regularization=0.004207; learning_rate=0.02286; max_iter=150; max_leaf_nodes=31; min_samples_leaf=20
+XGBoost,colsample_bytree=0.8; learning_rate=0.0119; max_depth=6; min_child_weight=1; n_estimators=700; reg_lambda=0.1099; scale_pos_weight=5; subsample=0.8
+LightGBM,class_weight=None; colsample_bytree=0.6; learning_rate=0.01724; min_child_samples=10; n_estimators=200; num_leaves=15; reg_lambda=0.1256; subsample=0.6
+Neural network (MLP),"alpha=4.207e-05; hidden_layer_sizes=(64,); learning_rate_init=0.0008289"

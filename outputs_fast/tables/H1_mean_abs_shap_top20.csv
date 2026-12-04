@@ -1,0 +1,21 @@
+Rank,Feature,Mean |SHAP|
+1,Borrowing dependency,0.1462044020172428
+2,Quick Ratio,0.1430206288903187
+3,Persistent EPS in the Last Four Seasons,0.1216780653058282
+4,Total debt/Total net worth,0.0885922485762422
+5,Retained Earnings to Total Assets,0.0832319841836374
+6,Non-industry income and expenditure/revenue,0.0811629009208358
+7,Interest-bearing debt interest rate,0.0676091152585026
+8,ROA(C) before interest and depreciation before interest,0.0675253398191905
+9,Net Income to Total Assets,0.0657578310655927
+10,Allocation rate per person,0.0638952422230042
+11,Debt ratio %,0.0635099730810578
+12,Continuous interest rate (after tax),0.0592297725251968
+13,Net Value Growth Rate,0.0472087267140169
+14,Accounts Receivable Turnover,0.0356945272131888
+15,Equity to Liability,0.0283471183937118
+16,Liability to Equity,0.0275822883477403
+17,Net Income to Stockholder's Equity,0.0273204243650156
+18,Research and development expense rate,0.0251071835073871
+19,Operating profit per person,0.0250127319955751
+20,Current Liability to Assets,0.0237418241126418

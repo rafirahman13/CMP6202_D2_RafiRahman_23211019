@@ -1,0 +1,9 @@
+Model,Selector,Best k,CV PR-AUC,Δ vs all 94,Fit time vs all
+Logistic regression,ANOVA,30,0.378 ± 0.041,+0.045,0.6×
+Logistic regression,Mutual information,30,0.379 ± 0.045,+0.046,6.1×
+Logistic regression,L1,10,0.373 ± 0.051,+0.040,1.7×
+Logistic regression,Tree importance,10,0.368 ± 0.047,+0.036,3.6×
+Extra trees,ANOVA,93 (nearly all),0.411 ± 0.078,-0.007,1.1×
+Extra trees,Mutual information,93 (nearly all),0.411 ± 0.069,-0.006,2.1×
+Extra trees,L1,93 (nearly all),0.411 ± 0.077,-0.007,1.1×
+Extra trees,Tree importance,93 (nearly all),0.422 ± 0.079,+0.004,1.7×

@@ -1,0 +1,95 @@
+,anova,mi,l1,tree,corr_pruned
+Accounts Receivable Turnover,0.0,0.0,0.9333333333333333,0.0,1.0
+After-tax Net Profit Growth Rate,0.0,0.0,0.0,0.0,1.0
+After-tax net Interest Rate,0.06666666666666667,1.0,0.0,0.0,0.0
+Allocation rate per person,0.0,0.0,0.0,0.0,1.0
+Average Collection Days,0.0,0.0,0.0,0.0,1.0
+Borrowing dependency,1.0,1.0,1.0,1.0,1.0
+CFO to Assets,0.9333333333333333,0.0,0.06666666666666667,0.13333333333333333,1.0
+Cash Flow Per Share,0.0,0.0,0.06666666666666667,0.0,1.0
+Cash Flow to Equity,0.06666666666666667,0.0,0.8,0.0,1.0
+Cash Flow to Liability,0.0,0.0,0.8666666666666667,0.0,1.0
+Cash Flow to Sales,0.0,0.0,0.0,0.0,0.2
+Cash Flow to Total Assets,0.0,0.0,0.13333333333333333,0.0,1.0
+Cash Reinvestment %,0.26666666666666666,0.0,0.6,0.0,1.0
+Cash Turnover Rate,0.0,0.0,1.0,0.0,1.0
+Cash flow rate,0.0,0.0,0.7333333333333333,0.0,1.0
+Cash/Current Liability,0.3333333333333333,0.0,0.0,0.0,1.0
+Cash/Total Assets,0.3333333333333333,0.0,1.0,1.0,1.0
+Contingent liabilities/Net worth,0.0,0.0,0.3333333333333333,0.0,1.0
+Continuous Net Profit Growth Rate,0.0,0.0,0.6666666666666666,0.0,1.0
+Continuous interest rate (after tax),0.06666666666666667,1.0,0.0,0.0,0.0
+Current Asset Turnover Rate,0.0,0.0,0.3333333333333333,0.0,1.0
+Current Assets/Total Assets,0.0,0.0,0.26666666666666666,0.0,1.0
+Current Liabilities/Equity,1.0,0.6666666666666666,0.2,1.0,1.0
+Current Liabilities/Liability,0.0,0.0,0.4,0.0,1.0
+Current Liability to Assets,1.0,0.0,0.0,1.0,1.0
+Current Liability to Current Assets,1.0,0.8,0.2,1.0,1.0
+Current Liability to Equity,1.0,0.6,0.06666666666666667,1.0,0.0
+Current Liability to Liability,0.0,0.0,0.26666666666666666,0.0,0.0
+Current Ratio,0.0,0.8,0.3333333333333333,0.0,1.0
+Debt ratio %,1.0,1.0,1.0,1.0,1.0
+Degree of Financial Leverage (DFL),0.0,1.0,0.3333333333333333,0.0,1.0
+Equity to Liability,0.0,1.0,0.26666666666666666,1.0,1.0
+Equity to Long-term Liability,0.2,0.0,0.0,0.8,1.0
+Fixed Assets Turnover Frequency,0.0,0.0,1.0,0.9333333333333333,1.0
+Fixed Assets to Assets,0.0,0.0,0.0,0.0,1.0
+Gross Profit to Sales,0.26666666666666666,0.0,0.06666666666666667,0.0,0.0
+Interest Coverage Ratio (Interest expense to EBIT),0.0,1.0,0.0,0.0,1.0
+Interest Expense Ratio,0.0,1.0,0.0,0.0,1.0
+Interest-bearing debt interest rate,0.0,0.0,0.0,0.0,1.0
+Inventory Turnover Rate (times),0.0,0.0,0.5333333333333333,0.0,1.0
+Inventory and accounts receivable/Net value,0.4,0.0,1.0,0.0,1.0
+Inventory/Current Liability,0.0,0.0,0.8666666666666667,0.0,1.0
+Inventory/Working Capital,0.0,0.4,0.6,0.0,1.0
+Liability to Equity,1.0,1.0,0.06666666666666667,1.0,0.13333333333333333
+Liability-Assets Flag,0.2,0.0,0.8,0.0,0.9333333333333333
+Long-term Liability to Current Assets,0.0,0.0,0.0,0.0,1.0
+Long-term fund suitability ratio (A),0.0,0.0,0.0,0.0,1.0
+Net Income to Stockholder's Equity,1.0,1.0,0.0,1.0,1.0
+Net Income to Total Assets,1.0,1.0,0.3333333333333333,1.0,0.0
+Net Value Growth Rate,0.0,0.2,0.0,0.0,0.8
+Net Value Per Share (A),1.0,1.0,0.0,1.0,0.0
+Net Value Per Share (B),1.0,1.0,0.9333333333333333,1.0,1.0
+Net Value Per Share (C),1.0,1.0,0.0,1.0,0.0
+Net Worth Turnover Rate (times),0.0,0.0,0.8,0.0,1.0
+Net profit before tax/Paid-in capital,1.0,1.0,0.0,1.0,0.0
+Net worth/Assets,1.0,1.0,1.0,1.0,0.0
+No-credit Interval,0.0,0.0,0.0,0.0,1.0
+Non-industry income and expenditure/revenue,0.06666666666666667,0.7333333333333333,0.0,0.0,0.7333333333333333
+Operating Expense Rate,0.0,0.0,0.13333333333333333,0.0,1.0
+Operating Funds to Liability,0.0,0.0,0.13333333333333333,0.06666666666666667,1.0
+Operating Gross Margin,0.13333333333333333,0.0,0.0,0.0,1.0
+Operating Profit Growth Rate,0.0,0.0,0.0,0.0,1.0
+Operating Profit Per Share (Yuan ¥),1.0,0.5333333333333333,0.2,0.4666666666666667,1.0
+Operating Profit Rate,0.0,0.0,0.0,0.0,1.0
+Operating profit per person,0.06666666666666667,0.0,0.8666666666666667,0.0,1.0
+Operating profit/Paid-in capital,1.0,0.26666666666666666,0.8666666666666667,0.8666666666666667,0.0
+Per Share Net profit before tax (Yuan ¥),1.0,1.0,0.0,1.0,0.0
+Persistent EPS in the Last Four Seasons,1.0,1.0,1.0,1.0,1.0
+Pre-tax net Interest Rate,0.06666666666666667,1.0,0.0,0.0,0.2
+Quick Asset Turnover Rate,0.0,0.0,0.6666666666666666,0.0,1.0
+Quick Assets/Current Liability,0.0,0.0,0.0,0.0,0.8
+Quick Assets/Total Assets,0.0,0.0,0.06666666666666667,0.3333333333333333,1.0
+Quick Ratio,0.0,0.0,0.13333333333333333,0.0,1.0
+ROA(A) before interest and % after tax,1.0,1.0,0.0,1.0,1.0
+ROA(B) before interest and depreciation after tax,1.0,1.0,0.4666666666666667,1.0,0.0
+ROA(C) before interest and depreciation before interest,1.0,1.0,0.8,1.0,1.0
+Realized Sales Gross Margin,0.13333333333333333,0.0,0.06666666666666667,0.0,0.0
+Realized Sales Gross Profit Growth Rate,0.0,0.0,0.5333333333333333,0.0,1.0
+Regular Net Profit Growth Rate,0.0,0.0,0.26666666666666666,0.0,0.0
+Research and development expense rate,0.0,0.0,0.5333333333333333,0.0,1.0
+Retained Earnings to Total Assets,1.0,1.0,0.4666666666666667,1.0,1.0
+Revenue Per Share (Yuan ¥),0.0,0.0,0.0,0.0,1.0
+Revenue per person,0.0,0.0,1.0,0.0,1.0
+Tax rate (A),1.0,0.2,0.2,1.0,1.0
+Total Asset Growth Rate,0.0,0.0,0.2,1.0,1.0
+Total Asset Return Growth Rate Ratio,0.2,0.0,0.0,0.0,0.2
+Total Asset Turnover,0.0,0.0,0.4,0.13333333333333333,1.0
+Total assets to GNP price,0.0,0.0,0.13333333333333333,0.0,1.0
+Total debt/Total net worth,0.0,0.13333333333333333,0.8,1.0,1.0
+Total expense/Assets,1.0,0.0,0.2,0.0,1.0
+Total income/Total expense,0.2,1.0,0.0,0.26666666666666666,1.0
+Working Capital to Total Assets,1.0,0.6,0.0,1.0,1.0
+Working Capital/Equity,1.0,0.0,0.0,0.0,1.0
+Working capitcal Turnover Rate,0.0,0.06666666666666667,0.0,0.0,0.06666666666666667

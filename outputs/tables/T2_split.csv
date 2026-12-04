@@ -1,0 +1,4 @@
+Set,Firms,Bankrupt,Bankrupt %,Use
+Train,"4,773",154,3.23,"EDA, CV, tuning, thresholds"
+Test,"2,046",66,3.23,Single final evaluation
+Total,"6,819",220,3.23,—

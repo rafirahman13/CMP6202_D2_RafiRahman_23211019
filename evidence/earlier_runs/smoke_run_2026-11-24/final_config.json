@@ -1,0 +1,94 @@
+{
+  "finalists": {
+    "et": {
+      "best_params": {
+        "model__class_weight": null,
+        "model__max_depth": null,
+        "model__max_features": "sqrt",
+        "model__min_samples_leaf": 2
+      },
+      "calibration": "none",
+      "cv_pr_auc": 0.4239826562092831,
+      "f2_threshold": 0.14644278706800426,
+      "file": "et.joblib",
+      "label": "Extra trees",
+      "pipeline": "ExtraTreesClassifier",
+      "sha256": "53aa790e90efe877406e135bdada901eb32afae918cb1581d62e3d92429ccb39",
+      "thresholds_by_cost_ratio": {
+        "1": 0.4263333333333333,
+        "10": 0.12833333333333333,
+        "20": 0.05611111111111112,
+        "5": 0.1477777777777778
+      }
+    },
+    "lgbm": {
+      "best_params": {
+        "model__class_weight": null,
+        "model__colsample_bytree": 0.6,
+        "model__learning_rate": 0.017240892195821537,
+        "model__min_child_samples": 10,
+        "model__n_estimators": 200,
+        "model__num_leaves": 15,
+        "model__reg_lambda": 0.12561043700013558,
+        "model__subsample": 0.6
+      },
+      "calibration": "none",
+      "cv_pr_auc": 0.42503709132453427,
+      "f2_threshold": 0.0484635182293582,
+      "file": "lgbm.joblib",
+      "label": "LightGBM",
+      "pipeline": "LGBMClassifier",
+      "sha256": "fccb9927978661ae63ee198f1a09299a86560a5611719fbc3b2e4d996e6520e0",
+      "thresholds_by_cost_ratio": {
+        "1": 0.6234342553635016,
+        "10": 0.036619639617036785,
+        "20": 0.016073169780888363,
+        "5": 0.049624774938828616
+      }
+    },
+    "lr": {
+      "best_params": {
+        "model__C": 0.0745934328572655,
+        "model__l1_ratio": 0.0,
+        "prune__threshold": 0.99,
+        "select__k": 30,
+        "select__method": "tree"
+      },
+      "calibration": "none",
+      "cv_pr_auc": 0.3805741306646916,
+      "f2_threshold": 0.7286808033575373,
+      "file": "lr.joblib",
+      "label": "Logistic regression",
+      "pipeline": "clip -> prune -> select[tree,k=30] -> scale -> LogisticRegression",
+      "sha256": "7cd9032aa5299524bd0251953a3d0fab2ec82b0289d9e13caba4203cf8801b01",
+      "thresholds_by_cost_ratio": {
+        "1": 0.9944029974038642,
+        "10": 0.7305707873598735,
+        "20": 0.5593078020555519,
+        "5": 0.8254364943110921
+      }
+    },
+    "vote": {
+      "calibration": "isotonic",
+      "cv_pr_auc": 0.4350695916643785,
+      "f2_threshold": 0.1502590832816757,
+      "file": "vote.joblib",
+      "label": "Soft-voting ensemble",
+      "pipeline": "CalibratedClassifierCV",
+      "sha256": "9b7cf2d328ffb1f1ca886ede9254aad5bca9571a1732e55317d4d9a4f53eac0d",
+      "thresholds_by_cost_ratio": {
+        "1": 0.4265359477124184,
+        "10": 0.0832249566493264,
+        "20": 0.07436146501611397,
+        "5": 0.1584722735062156
+      }
+    }
+  },
+  "frozen_utc": "2026-11-24T00:34:37+00:00",
+  "primary_cost_ratio": 10,
+  "primary_model": "vote",
+  "raw_data_sha256": "67bf2e7c75490f7ad3f76bbce57d49cdc25967cdab607527b94f944863fa14d8",
+  "seed": 42,
+  "selection_rule": "highest mean repeated 5x3 CV PR-AUC among finalists",
+  "train_sha256": "d14d02d871e6b2927f98a0336b8b54c9c601fb7152bbc91b58257abc8d7d74a3"
+}

@@ -1,0 +1,11 @@
+Check,Result,Action
+Rows × columns,"6,819 × 96","≥3,000 rows required by brief"
+Missing values,0,No imputation needed
+Duplicate rows,0,No de-duplication needed
+Non-numeric columns,0,No encoding needed
+Constant features,Net Income Flag,Dropped in-fold (DropConstant)
+Binary features,Liability-Assets Flag,Kept (0/1 flag)
+Header names with spaces,95,Stripped on load
+Features with max > 1e6,24,Mixed scales: winsorise / trees
+"Features fully in [0, 1]",71,Normalised ratios
+Negative values,0,None

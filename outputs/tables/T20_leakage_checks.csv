@@ -1,0 +1,6 @@
+Check,Result,Action
+"Identifiers, dates, duplicates",None; 0 duplicate rows,Nothing to remove
+A feature that separates the classes,Maximum |δ| = 0.77,No proxy for the label
+Constant column,Net Income Flag,Dropped inside each fold
+Near-duplicate ratios,28 pairs with |r| > 0.95,Pruned or selected in folds
+Leakage in the pipeline,Shuffled-label PR-AUC 0.043,Near the base rate: none

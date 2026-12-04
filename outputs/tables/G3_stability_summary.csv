@@ -1,0 +1,6 @@
+Method,Features kept,Mean Jaccard,Always selected
+anova,30,0.845,26
+mi,30,0.844,24
+l1,30,0.555,9
+tree,30,0.912,26
+corr_pruned,74,0.965,70

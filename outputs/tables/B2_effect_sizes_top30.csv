@@ -1,0 +1,31 @@
+Feature,Cliff’s δ,Median bankrupt,Median healthy,Pearson r,p (Holm)
+Persistent EPS in the Last Four Seasons,-0.774,0.1958,0.2249,-0.221,2.9e-58
+Net Income to Total Assets,-0.755,0.7663,0.8113,-0.313,2.2e-55
+Net profit before tax/Paid-in capital,-0.751,0.1537,0.1787,-0.203,9.2e-55
+Per Share Net profit before tax (Yuan ¥),-0.749,0.1547,0.1799,-0.203,1.7e-54
+Continuous interest rate (after tax),-0.747,0.7813,0.7816,-0.009,2.7e-54
+Retained Earnings to Total Assets,-0.743,0.9133,0.9379,-0.206,1.3e-53
+Net Income to Stockholder's Equity,-0.731,0.8363,0.8412,-0.216,5.4e-52
+Total debt/Total net worth,0.730,0.01581,0.005387,0.035,7.7e-52
+ROA(B) before interest and depreciation after tax,-0.726,0.4874,0.5532,-0.282,3.0e-51
+ROA(C) before interest and depreciation before interest,-0.725,0.441,0.5041,-0.271,4.1e-51
+Borrowing dependency,0.724,0.3829,0.3725,0.189,3.1e-51
+Total income/Total expense,-0.721,0.002057,0.002341,-0.007,1.4e-50
+Debt ratio %,0.719,0.1875,0.1095,0.245,2.7e-50
+Net worth/Assets,-0.719,0.8125,0.8905,-0.245,2.7e-50
+Equity to Liability,-0.719,0.01866,0.03444,-0.078,2.7e-50
+ROA(A) before interest and % after tax,-0.715,0.4904,0.5607,-0.284,9.9e-50
+After-tax net Interest Rate,-0.711,0.8091,0.8094,-0.010,4.1e-49
+Pre-tax net Interest Rate,-0.709,0.7971,0.7975,-0.009,6.4e-49
+Liability to Equity,0.694,0.286,0.2787,0.182,7.2e-47
+Net Value Per Share (B),-0.662,0.1572,0.1847,-0.171,1.1e-42
+Net Value Per Share (A),-0.662,0.1572,0.1847,-0.172,1.3e-42
+Quick Ratio,-0.661,0.002777,0.007539,0.036,1.6e-42
+Net Value Per Share (C),-0.656,0.1572,0.1847,-0.171,7.8e-42
+Net Value Growth Rate,-0.654,0.0003955,0.0004625,-0.003,1.2e-41
+Non-industry income and expenditure/revenue,-0.644,0.3033,0.3035,-0.017,2.1e-40
+Current Liability to Equity,0.631,0.3359,0.3296,0.174,1.0e-38
+Current Liabilities/Equity,0.631,0.3359,0.3296,0.174,1.0e-38
+Quick Assets/Current Liability,-0.612,0.003633,0.008064,-0.004,2.0e-36
+Operating Profit Per Share (Yuan ¥),-0.611,0.09059,0.1046,-0.133,2.2e-36
+Current Liability to Current Assets,0.611,0.04648,0.02727,0.169,2.2e-36

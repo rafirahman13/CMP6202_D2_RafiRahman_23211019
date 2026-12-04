@@ -1,0 +1,4 @@
+outer_fold,inner_best,pr_auc,roc_auc,brier,best_params
+0,0.370658886361333,0.39282598946805714,0.9495426600689758,0.1037292533455159,"{'model__C': 0.0745934328572655, 'model__l1_ratio': 0.0, 'prune__threshold': 0.99, 'select__k': 30, 'select__method': 'tree'}"
+1,0.37832265869619985,0.38218663015130716,0.9483575248281131,0.09646309763813816,"{'model__C': 0.0745934328572655, 'model__l1_ratio': 0.0, 'prune__threshold': 0.99, 'select__k': 30, 'select__method': 'tree'}"
+2,0.39451893973387536,0.3558886221399534,0.8774127832951362,0.09771199988073025,"{'model__C': 0.0745934328572655, 'model__l1_ratio': 0.0, 'prune__threshold': 0.99, 'select__k': 30, 'select__method': 'tree'}"

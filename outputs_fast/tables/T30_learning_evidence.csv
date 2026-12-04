@@ -1,0 +1,6 @@
+Course,Practice adopted,Measured evidence,Where
+Intro to Machine Learning,Locked the test set; PR-AUC instead of accuracy,1 scoring access; an all-negative model scores 96.8% accuracy,"Sections 2.2, 3.2; Appendix C"
+Intermediate Machine Learning,Fitted every step inside the folds; wrote leakage tests,25 tests pass; shuffled labels score 0.041 against a base rate of 0.032,"Sections 2.2, 2.3(d), 4; Appendix C"
+Feature Engineering,"Treated selection as a hypothesis, not a gain",Mutual information on logistic regression +0.046 (p = 0.334); ANOVA on extra trees −0.029 (p = 0.553),"Sections 2.3, 3.3; Appendix G"
+Machine Learning Explainability,Compared permutation importance with SHAP,4 of the top 10 features shared by both methods,Section 4; Appendix H
+Intro to AI Ethics,Examined who is missed; required human review,"17 of 66 test failures missed at 10:1; no protected attributes, so fairness is unmeasured","Section 4; Appendices I, L"

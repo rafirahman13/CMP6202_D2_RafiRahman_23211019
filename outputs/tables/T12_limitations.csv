@@ -1,0 +1,8 @@
+Limitation,Consequence for the credit-risk team,Mitigation / option
+Only 220 bankruptcies (66 in test),Wide CIs; small model differences unresolvable,Treat ranking of similar models as a tie; collect more failures
+Single country and period (1999–2009),Unknown performance under new economic conditions,"Re-validate on recent, local data before use"
+"No year/firm ID: random, not temporal, split",Possible optimism if firms repeat across years,Prefer out-of-time validation in deployment
+Mixed-scale features (source recording),Some explanations may reflect recording practice,Confirm data definitions with the data owner
+No protected attributes,Fairness across groups cannot be measured,Human review; monitoring (App. M)
+No prediction horizon in the data,"“Early warning” names the use, not a measured lead time",Obtain dated filings to measure lead time
+Annual ratios only,Firms that look healthy on paper are missed,"Add market, payment and governance signals"

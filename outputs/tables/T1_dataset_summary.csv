@@ -1,0 +1,10 @@
+Attribute,Value
+Source,"UCI Machine Learning Repository, id 572 (donated 27 June 2020); DOI 10.24432/C5004D"
+Licence,Creative Commons Attribution 4.0 International (CC BY 4.0): academic and commercial use permitted with attribution
+Origin,"Taiwan Economic Journal, listed firms, 1999–2009; bankruptcy per Taiwan Stock Exchange rules"
+Size,"6,819 firm records × 95 numeric features + binary target"
+Unit,"One row per firm record; firm identity and year are not given, so a firm may recur"
+Target,Bankrupt? = 1 for 220 firms (3.23%)
+Feature groups,"Leverage, activity, liquidity, profitability, growth, per-share, cash-flow, other"
+Quality,"0 missing, 0 duplicates; 1 constant column; 24 mixed-scale columns in the full file (22 in train; max ≈ 10^10)"
+Not available,"Firm identity, industry, year, macro-economic context, protected attributes"
