@@ -2,7 +2,7 @@
 
 Reproducible machine-learning project that builds and evaluates a bankruptcy early-warning model on the
 UCI *Taiwanese Bankruptcy Prediction* dataset (6,819 firms, 95 financial ratios, 3.2% bankrupt) for a
-lender's credit-risk team. The report is `report/CMP6202_Report.docx`; everything quoted in it is produced by this code.
+lender's credit-risk team. The report is `report/CMP6202_D2_RafiRahman_23211019_GitHub.docx`; everything quoted in it is produced by this code.
 
 ## 1. Quick start
 
@@ -56,7 +56,7 @@ Notebooks 01–06 follow the analysis in order.
 | `docs/` | Data dictionary, methods, model card, tutorial and documentation references (`TUTORIAL_REFERENCES.md`); `docs/certificates/` holds the five Kaggle Learn certificate images |
 | `tests/` | `pytest` suite |
 | `scripts/check_reproducibility.py` | Recomputes a sample of CV results from scratch, compares them with the saved ones and re-hashes the data and frozen configuration |
-| `report/` | The submitted Word report, `CMP6202_Report.docx` |
+| `report/` | The submitted Word report, `CMP6202_D2_RafiRahman_23211019_GitHub.docx` |
 | `evidence/` | Test-access logs and configurations of the earlier runs (`earlier_runs/`) and the script that finished the fast run (`fast_recovery/`), kept unchanged; see the report, Appendix C |
 
 ## 3. Leakage controls (why the test result can be trusted)
