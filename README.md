@@ -1,4 +1,4 @@
-# Early warning of corporate bankruptcy – CMP6202 D2 (Rafi Rahman, 23211019)
+# Early warning of corporate bankruptcy – CMP6202 D2 (Rafi Rahman)
 
 Reproducible machine-learning project that builds and evaluates a bankruptcy early-warning model on the
 UCI *Taiwanese Bankruptcy Prediction* dataset (6,819 firms, 95 financial ratios, 3.2% bankrupt) for a
