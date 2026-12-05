@@ -200,6 +200,6 @@ How the pipeline guards against leakage:
 
 ## Data licence and citation
 
-Taiwanese Bankruptcy Prediction [Dataset]. (2020). UCI Machine Learning Repository.
+Taiwanese Bankruptcy Prediction [Dataset]. (2020).
 [UCI Machine Learning Repository](https://doi.org/10.24432/C5004D) – "This dataset is licensed under a Creative Commons Attribution 4.0
 International (CC BY 4.0) license."
