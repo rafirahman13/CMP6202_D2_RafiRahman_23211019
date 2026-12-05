@@ -1,4 +1,4 @@
-# Early warning of corporate bankruptcy – CMP6202 D2 (Rafi Rahman)
+# Early warning of corporate bankruptcy – CMP6202 D2 (Rafi Rahman_23211019)
 
 ![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)
 ![CPU only](https://img.shields.io/badge/hardware-CPU%20only-6e7781)
