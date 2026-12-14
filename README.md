@@ -70,6 +70,27 @@ The notebooks in `notebooks/` are thin, annotated walkthroughs that import the s
 files are their Jupytext sources. To re-execute: `jupyter nbconvert --to notebook --execute notebooks/02_eda.ipynb`.
 Notebooks 01–06 follow the analysis in order.
 
+### Run in VS Code or Google Colab
+
+**VS Code.** Open the repository folder, open a terminal (Terminal → New Terminal) and use the same commands as in Quick start above (`python -m venv .venv`, activate it, `python -m pip install -r requirements.txt`, then `python -m pytest -q`).
+
+**Google Colab.** The unit tests were checked on Colab's default CPU runtime (Python 3.13.18): 25 passed. In a new notebook, run:
+
+```python
+!git clone https://github.com/rafirahman13/CMP6202_D2_RafiRahman_23211019
+%cd CMP6202_D2_RafiRahman_23211019
+!pip install -r requirements.txt -r requirements-dev.txt
+```
+
+The install replaces numpy, so restart the session (Runtime → Restart session), then run:
+
+```python
+%cd /content/CMP6202_D2_RafiRahman_23211019
+!python -m pytest -q
+```
+
+The saved figures and tables are already in `outputs/`. A full `python run_all.py` is not needed to check them, and a first full run takes about 55 minutes on 2 CPU cores, so a Colab session may disconnect before it finishes.
+
 ## Repository structure
 
 ```text
